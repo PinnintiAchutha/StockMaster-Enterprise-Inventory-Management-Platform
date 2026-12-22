@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.1.0] - 2026-12-22
+
+### Added
+- Multi-tenant `Organization`, `TenantBranchLink`, and `BranchBudget` models, quota checks, and Branch P&L comparison.
+- Stock reservations with TTL expiration, customer backorder queue, and bin-level putaway/picking allocator.
+- Advanced inventory valuation engine (`InventoryCostLayer`, landed costs, FIFO/LIFO/WAC, GMROI, `ValuationSnapshot`), shelf-life monitoring, batch quarantine, and serial lifecycle tracking.
+- Tiered Purchase Order approval workflows, supplier lead-time variance tracking, and budget-constrained MRP purchase planning engine.
+- Pick-Pack-Ship fulfillment waves, RMA inspection grading & credit memo refunds, and tiered volume discount/tax quoting engine.
+- GL-lite financial journal, trial balance, AR/AP/Inventory reconciliation, and employee activity anomaly monitoring.
+- In-transit partial/damaged transfer workflows, multi-echelon auto-rebalancing, and blind cycle-count tolerance reconciliation.
+- Expanded Streamlit UI (`Fulfillment & RMA`, `Enterprise Governance`) and comprehensive unit, API, regression, and security tests.
+
 ## [1.0.0] - 2026-12-22
 
 ### Added
