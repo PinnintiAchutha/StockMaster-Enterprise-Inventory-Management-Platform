@@ -1,0 +1,25 @@
+services:
+  backend:
+    build: .
+    container_name: stockmaster-api
+    command: uvicorn stockmaster.api.app:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    env_file:
+      - .env.example
+    environment:
+      - DATABASE_URL=sqlite:////app/data/stockmaster.db
+
+  frontend:
+    build: .
+    container_name: stockmaster-ui
+    command: streamlit run stockmaster/frontend/app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+    environment:
+      - STOCKMASTER_API_URL=http://backend:8000
