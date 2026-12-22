@@ -213,8 +213,10 @@ class ProductService:
 
         for idx, row in df.iterrows():
             try:
-                raw_sku = str(row.get("sku", "")).strip()
-                name = str(row.get("name", "")).strip()
+                sku_val = row.get("sku")
+                name_val = row.get("name")
+                raw_sku = "" if pd.isna(sku_val) else str(sku_val).strip()
+                name = "" if pd.isna(name_val) else str(name_val).strip()
                 if not raw_sku or not name:
                     raise ValueError("Missing required 'sku' or 'name' column.")
 
