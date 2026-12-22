@@ -8,6 +8,7 @@ from stockmaster.frontend.api_client import StockMasterAPIClient
 from stockmaster.frontend.pages.admin_settings import render_admin_page
 from stockmaster.frontend.pages.analytics_reports import render_analytics_reports_page
 from stockmaster.frontend.pages.dashboard import render_dashboard_page
+from stockmaster.frontend.pages.intelligence import render_intelligence_page
 from stockmaster.frontend.pages.inventory import render_inventory_page
 from stockmaster.frontend.pages.login import render_login_page
 from stockmaster.frontend.pages.products import render_products_page
@@ -51,6 +52,7 @@ def main() -> None:
                 "Sales & Invoices",
                 "Warehouses & Transfers",
                 "Analytics & Reports",
+                "Supply Chain Intelligence",
                 "Administration",
             ],
         )
@@ -68,6 +70,7 @@ def main() -> None:
         "Sales & Invoices": render_sales_page,
         "Warehouses & Transfers": render_warehouses_page,
         "Analytics & Reports": render_analytics_reports_page,
+        "Supply Chain Intelligence": render_intelligence_page,
         "Administration": render_admin_page,
     }
     page_map[nav](client)
