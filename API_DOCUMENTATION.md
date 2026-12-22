@@ -28,3 +28,6 @@ Interactive OpenAPI/Swagger documentation is available locally at `http://127.0.
 | `/api/v1/commerce` | Pick-Pack-Ship fulfillment waves, RMA inspection/refunds, tiered discounts, and price quotes |
 | `/api/v1/finance` | GL-lite double-entry journals, trial balance, financial reconciliation, employee activity monitoring |
 | `/api/v1/warehouse-ops` | In-transit partial/damaged transfer receipts, auto-rebalance, and blind cycle counts |
+| `/api/v1/intelligence-pro` | Predictive stockout risk, turnover/DIO, EWMA lead-time forecast, dead stock disposition |
+| `/api/v1/warehouse-p4` | Warehouse location tree, outbound packing slips, and scheduled warehouse audits |
+| `/api/v1/operations-p4` | Department purchase budgets (encumbrance/spend) and customer credit limit reviews |
