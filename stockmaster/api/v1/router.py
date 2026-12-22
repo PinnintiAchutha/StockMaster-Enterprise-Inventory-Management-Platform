@@ -13,9 +13,11 @@ from stockmaster.api.v1 import (
     fulfillment,
     health,
     intelligence,
+    intelligence_p4,
     inventory,
     invoices,
     kitting_capacity,
+    operations_p4,
     partners,
     procurement_ext,
     products,
@@ -27,6 +29,7 @@ from stockmaster.api.v1 import (
     users,
     valuation,
     warehouse_ops,
+    warehouse_p4,
     warehouses,
 )
 
@@ -56,3 +59,6 @@ api_router.include_router(warehouse_ops.router)
 api_router.include_router(commerce_ext.router)
 api_router.include_router(kitting_capacity.router)
 api_router.include_router(enterprise_ext.router)
+api_router.include_router(intelligence_p4.router)
+api_router.include_router(warehouse_p4.router)
+api_router.include_router(operations_p4.router)
