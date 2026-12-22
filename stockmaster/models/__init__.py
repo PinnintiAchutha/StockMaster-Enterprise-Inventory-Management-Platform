@@ -37,6 +37,7 @@ from stockmaster.models.inventory import (
 from stockmaster.models.invoice import Invoice, InvoiceLine
 from stockmaster.models.kitting import DockAppointment, KitComponent, KitDefinition
 from stockmaster.models.partner import Customer, Supplier
+from stockmaster.models.procurement_budget import CustomerCreditReview, DepartmentPurchaseBudget
 from stockmaster.models.procurement_ext import (
     PurchaseApprovalPolicy,
     PurchaseApprovalRequest,
@@ -67,6 +68,7 @@ from stockmaster.models.valuation import (
     ValuationSnapshot,
 )
 from stockmaster.models.warehouse import Warehouse, WarehouseBin, WarehouseZone
+from stockmaster.models.warehouse_p4 import PackingSlip, WarehouseAuditItem, WarehouseAuditSession
 
 __all__ = [
     "AuditLog",
@@ -111,6 +113,8 @@ __all__ = [
     "Supplier",
     "Product",
     "ProductBarcode",
+    "CustomerCreditReview",
+    "DepartmentPurchaseBudget",
     "PurchaseApprovalPolicy",
     "PurchaseApprovalRequest",
     "SupplierLeadTimeLog",
@@ -140,4 +144,7 @@ __all__ = [
     "Warehouse",
     "WarehouseBin",
     "WarehouseZone",
+    "PackingSlip",
+    "WarehouseAuditItem",
+    "WarehouseAuditSession",
 ]
