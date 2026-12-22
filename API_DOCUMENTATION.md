@@ -31,3 +31,7 @@ Interactive OpenAPI/Swagger documentation is available locally at `http://127.0.
 | `/api/v1/intelligence-pro` | Predictive stockout risk, turnover/DIO, EWMA lead-time forecast, dead stock disposition |
 | `/api/v1/warehouse-p4` | Warehouse location tree, outbound packing slips, and scheduled warehouse audits |
 | `/api/v1/operations-p4` | Department purchase budgets (encumbrance/spend) and customer credit limit reviews |
+| `/api/v1/quality-control` | Quality inspection lots, defect tracking, supplier scorecards, compliance docs & volume rebates |
+| `/api/v1/enterprise-ops` | Sales territories, tiered commissions, local alert rules, slotting & pick-path optimization |
+| `/api/v1/landed-cost` | Offline multi-currency FX rates, USD triangulation, and landed cost voucher allocation |
+| `/api/v1/executive` | Cross-module executive pack export (JSON/XLSX) and RBAC security posture compliance audit |
