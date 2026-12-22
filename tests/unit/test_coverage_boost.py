@@ -13,6 +13,7 @@ from sqlalchemy.orm import Session
 from stockmaster.core.config import get_settings
 from stockmaster.core.constants import StockMovementType
 from stockmaster.core.exceptions import BusinessRuleError
+from stockmaster.db.session import reset_engine
 from stockmaster.models import Product, Warehouse
 from stockmaster.services.backup_service import BackupService
 from stockmaster.services.intelligence.eoq_rop import EOQOptimizer
@@ -25,19 +26,26 @@ from stockmaster.services.warehouse_service import WarehouseService
 def test_backup_restore_and_eoq_sensitivity(tmp_path: Path, db_session: Session) -> None:
     """Verify backup restore roundtrip and EOQ cost sensitivity curve."""
     settings = get_settings()
+    orig_url = settings.database_url
+    orig_backup_dir = settings.backup_dir
     db_file = tmp_path / "restore_test.db"
     db_file.write_bytes(b"original-db-bytes")
     settings.database_url = f"sqlite:///{db_file.as_posix()}"
     settings.backup_dir = tmp_path / "backups"
     settings.ensure_directories()
 
-    svc = BackupService()
-    created = svc.create_backup(label="test")
-    db_file.write_bytes(b"corrupted-db-bytes")
+    try:
+        svc = BackupService()
+        created = svc.create_backup(label="test")
+        db_file.write_bytes(b"corrupted-db-bytes")
 
-    res = svc.restore_backup(created["filename"])
-    assert res["status"] == "restored"
-    assert db_file.read_bytes() == b"original-db-bytes"
+        res = svc.restore_backup(created["filename"])
+        assert res["status"] == "restored"
+        assert db_file.read_bytes() == b"original-db-bytes"
+    finally:
+        settings.database_url = orig_url
+        settings.backup_dir = orig_backup_dir
+        reset_engine()
 
     curve = EOQOptimizer(db_session).generate_eoq_sensitivity(
         annual_demand=1200.0,
