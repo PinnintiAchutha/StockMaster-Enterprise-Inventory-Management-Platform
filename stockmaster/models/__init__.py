@@ -35,6 +35,7 @@ from stockmaster.models.sales import (
     SalesOrder,
     StockReturn,
 )
+from stockmaster.models.tenant import BranchBudget, Organization, TenantBranchLink
 from stockmaster.models.user import User
 from stockmaster.models.warehouse import Warehouse, WarehouseBin, WarehouseZone
 
@@ -70,6 +71,9 @@ __all__ = [
     "Permission",
     "Role",
     "RolePermission",
+    "BranchBudget",
+    "Organization",
+    "TenantBranchLink",
     "CustomerPayment",
     "GoodsDispatch",
     "SalesItem",
