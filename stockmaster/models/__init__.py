@@ -65,6 +65,12 @@ from stockmaster.models.sales import (
     SalesOrder,
     StockReturn,
 )
+from stockmaster.models.sales_commission import (
+    AlertRuleDefinition,
+    SalesCommissionLedger,
+    SalesCommissionRule,
+    SalesTerritory,
+)
 from stockmaster.models.tenant import BranchBudget, Organization, TenantBranchLink
 from stockmaster.models.user import User
 from stockmaster.models.valuation import (
@@ -157,4 +163,8 @@ __all__ = [
     "QualityInspectionLot",
     "SupplierComplianceDoc",
     "SupplierRebateAgreement",
+    "AlertRuleDefinition",
+    "SalesCommissionLedger",
+    "SalesCommissionRule",
+    "SalesTerritory",
 ]
