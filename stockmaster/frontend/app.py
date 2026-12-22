@@ -15,6 +15,7 @@ from stockmaster.frontend.pages.inventory import render_inventory_page
 from stockmaster.frontend.pages.login import render_login_page
 from stockmaster.frontend.pages.products import render_products_page
 from stockmaster.frontend.pages.purchases import render_purchases_page
+from stockmaster.frontend.pages.quality_and_commissions import render_quality_commissions_page
 from stockmaster.frontend.pages.risk_and_audits import render_risk_and_audits_page
 from stockmaster.frontend.pages.sales import render_sales_page
 from stockmaster.frontend.pages.warehouse_advanced import render_warehouse_advanced_page
@@ -82,6 +83,7 @@ def main() -> None:
         "Analytics & Reports": render_analytics_reports_page,
         "Supply Chain Intelligence": render_intelligence_page,
         "Risk, Audits & Budgets": render_risk_and_audits_page,
+        "QC, Commissions & Landed Cost": render_quality_commissions_page,
         "Enterprise Governance": render_enterprise_ops_page,
         "Administration": render_admin_page,
     }
