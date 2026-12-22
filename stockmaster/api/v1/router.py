@@ -9,6 +9,7 @@ from stockmaster.api.v1 import (
     catalog,
     commerce_ext,
     enterprise_ext,
+    enterprise_ops_p4,
     finance_activity,
     fulfillment,
     health,
@@ -64,3 +65,4 @@ api_router.include_router(intelligence_p4.router)
 api_router.include_router(warehouse_p4.router)
 api_router.include_router(operations_p4.router)
 api_router.include_router(quality_control.router)
+api_router.include_router(enterprise_ops_p4.router)
