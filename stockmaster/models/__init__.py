@@ -50,6 +50,12 @@ from stockmaster.models.purchase import (
     PurchaseOrder,
     SupplierPayment,
 )
+from stockmaster.models.quality_control import (
+    QualityDefectRecord,
+    QualityInspectionLot,
+    SupplierComplianceDoc,
+    SupplierRebateAgreement,
+)
 from stockmaster.models.rma_fulfillment import FulfillmentWave, RMARequest, TieredDiscountRule
 from stockmaster.models.role import Permission, Role, RolePermission
 from stockmaster.models.sales import (
@@ -147,4 +153,8 @@ __all__ = [
     "PackingSlip",
     "WarehouseAuditItem",
     "WarehouseAuditSession",
+    "QualityDefectRecord",
+    "QualityInspectionLot",
+    "SupplierComplianceDoc",
+    "SupplierRebateAgreement",
 ]
