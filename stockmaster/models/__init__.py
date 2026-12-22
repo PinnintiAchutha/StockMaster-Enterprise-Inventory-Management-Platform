@@ -36,6 +36,11 @@ from stockmaster.models.inventory import (
 )
 from stockmaster.models.invoice import Invoice, InvoiceLine
 from stockmaster.models.kitting import DockAppointment, KitComponent, KitDefinition
+from stockmaster.models.landed_cost import (
+    CurrencyRate,
+    LandedCostAllocationLine,
+    LandedCostVoucher,
+)
 from stockmaster.models.partner import Customer, Supplier
 from stockmaster.models.procurement_budget import CustomerCreditReview, DepartmentPurchaseBudget
 from stockmaster.models.procurement_ext import (
@@ -167,4 +172,7 @@ __all__ = [
     "SalesCommissionLedger",
     "SalesCommissionRule",
     "SalesTerritory",
+    "CurrencyRate",
+    "LandedCostAllocationLine",
+    "LandedCostVoucher",
 ]

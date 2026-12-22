@@ -18,6 +18,7 @@ from stockmaster.api.v1 import (
     inventory,
     invoices,
     kitting_capacity,
+    landed_cost,
     operations_p4,
     partners,
     procurement_ext,
@@ -66,3 +67,4 @@ api_router.include_router(warehouse_p4.router)
 api_router.include_router(operations_p4.router)
 api_router.include_router(quality_control.router)
 api_router.include_router(enterprise_ops_p4.router)
+api_router.include_router(landed_cost.router)
