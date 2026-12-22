@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.2.0] - 2026-12-22
+
+### Added
+- Phase 4 Advanced Inventory Intelligence (`PredictiveStockoutEngine`, `InventoryTurnoverAnalyzer`, `LeadTimeForecaster`, `DeadStockDispositionEngine`).
+- Enterprise Warehouse Management (`WarehouseHierarchyService`, `PackingDispatchService`, `WarehouseAuditService`, `WarehouseSlottingOptimizer` with Manhattan pick-path routing).
+- Quality Control inspection lots, defect severity tracking, supplier quality scorecards (PPM/grade), onboarding compliance readiness, and tiered supplier rebate settlements.
+- Department purchase budget encumbrance, customer credit limit reviews, sales territories, tiered commission ledger, and offline threshold alert rule engine.
+- Offline multi-currency FX triangulation, persisted landed cost vouchers, multi-sheet Executive Operations Pack (JSON/XLSX), and RBAC Security Compliance Analyzer.
+
 ## [1.1.0] - 2026-12-22
 
 ### Added
