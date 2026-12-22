@@ -10,6 +10,8 @@ from stockmaster.models.audit import (
 from stockmaster.models.batch import ProductBatch, SerialNumber
 from stockmaster.models.branch import Branch
 from stockmaster.models.catalog import Brand, Category, DiscountRule, TaxRate
+from stockmaster.models.finance_activity import FinancialJournalEntry, FinancialReconciliationRun
+from stockmaster.models.fulfillment import Backorder, BinInventory, StockReservation
 from stockmaster.models.inventory import (
     InventoryItem,
     StockAdjustment,
@@ -20,6 +22,11 @@ from stockmaster.models.inventory import (
 )
 from stockmaster.models.invoice import Invoice, InvoiceLine
 from stockmaster.models.partner import Customer, Supplier
+from stockmaster.models.procurement_ext import (
+    PurchaseApprovalPolicy,
+    PurchaseApprovalRequest,
+    SupplierLeadTimeLog,
+)
 from stockmaster.models.product import Product, ProductBarcode
 from stockmaster.models.purchase import (
     GoodsReceipt,
@@ -27,6 +34,7 @@ from stockmaster.models.purchase import (
     PurchaseOrder,
     SupplierPayment,
 )
+from stockmaster.models.rma_fulfillment import FulfillmentWave, RMARequest, TieredDiscountRule
 from stockmaster.models.role import Permission, Role, RolePermission
 from stockmaster.models.sales import (
     CustomerPayment,
@@ -37,6 +45,12 @@ from stockmaster.models.sales import (
 )
 from stockmaster.models.tenant import BranchBudget, Organization, TenantBranchLink
 from stockmaster.models.user import User
+from stockmaster.models.valuation import (
+    BatchQuarantine,
+    InventoryCostLayer,
+    SerialLifecycleEvent,
+    ValuationSnapshot,
+)
 from stockmaster.models.warehouse import Warehouse, WarehouseBin, WarehouseZone
 
 __all__ = [
@@ -52,6 +66,11 @@ __all__ = [
     "Category",
     "DiscountRule",
     "TaxRate",
+    "FinancialJournalEntry",
+    "FinancialReconciliationRun",
+    "Backorder",
+    "BinInventory",
+    "StockReservation",
     "InventoryItem",
     "StockAdjustment",
     "StockMovement",
@@ -64,10 +83,16 @@ __all__ = [
     "Supplier",
     "Product",
     "ProductBarcode",
+    "PurchaseApprovalPolicy",
+    "PurchaseApprovalRequest",
+    "SupplierLeadTimeLog",
     "GoodsReceipt",
     "PurchaseItem",
     "PurchaseOrder",
     "SupplierPayment",
+    "FulfillmentWave",
+    "RMARequest",
+    "TieredDiscountRule",
     "Permission",
     "Role",
     "RolePermission",
@@ -80,6 +105,10 @@ __all__ = [
     "SalesOrder",
     "StockReturn",
     "User",
+    "BatchQuarantine",
+    "InventoryCostLayer",
+    "SerialLifecycleEvent",
+    "ValuationSnapshot",
     "Warehouse",
     "WarehouseBin",
     "WarehouseZone",
