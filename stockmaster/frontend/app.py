@@ -16,6 +16,7 @@ from stockmaster.frontend.pages.login import render_login_page
 from stockmaster.frontend.pages.products import render_products_page
 from stockmaster.frontend.pages.purchases import render_purchases_page
 from stockmaster.frontend.pages.sales import render_sales_page
+from stockmaster.frontend.pages.warehouse_advanced import render_warehouse_advanced_page
 from stockmaster.frontend.pages.warehouses import render_warehouses_page
 from stockmaster.frontend.styles import inject_styles
 
@@ -54,6 +55,7 @@ def main() -> None:
                 "Sales & Invoices",
                 "Fulfillment & RMA",
                 "Warehouses & Transfers",
+                "Scanner, Docks & Consignment",
                 "Analytics & Reports",
                 "Supply Chain Intelligence",
                 "Enterprise Governance",
@@ -74,6 +76,7 @@ def main() -> None:
         "Sales & Invoices": render_sales_page,
         "Fulfillment & RMA": render_fulfillment_hub_page,
         "Warehouses & Transfers": render_warehouses_page,
+        "Scanner, Docks & Consignment": render_warehouse_advanced_page,
         "Analytics & Reports": render_analytics_reports_page,
         "Supply Chain Intelligence": render_intelligence_page,
         "Enterprise Governance": render_enterprise_ops_page,
