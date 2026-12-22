@@ -7,12 +7,15 @@ from stockmaster.api.v1 import (
     analytics,
     auth,
     catalog,
+    commerce_ext,
+    enterprise_ext,
     finance_activity,
     fulfillment,
     health,
     intelligence,
     inventory,
     invoices,
+    kitting_capacity,
     partners,
     procurement_ext,
     products,
@@ -50,3 +53,6 @@ api_router.include_router(procurement_ext.router)
 api_router.include_router(rma_pricing.router)
 api_router.include_router(finance_activity.router)
 api_router.include_router(warehouse_ops.router)
+api_router.include_router(commerce_ext.router)
+api_router.include_router(kitting_capacity.router)
+api_router.include_router(enterprise_ext.router)

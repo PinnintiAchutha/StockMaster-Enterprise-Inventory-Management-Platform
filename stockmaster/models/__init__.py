@@ -10,6 +10,20 @@ from stockmaster.models.audit import (
 from stockmaster.models.batch import ProductBatch, SerialNumber
 from stockmaster.models.branch import Branch
 from stockmaster.models.catalog import Brand, Category, DiscountRule, TaxRate
+from stockmaster.models.commerce_ext import (
+    BarcodeScanEvent,
+    BarcodeScanSession,
+    PriceList,
+    PriceListItem,
+    ProductVariant,
+    VendorContract,
+)
+from stockmaster.models.enterprise_ext import (
+    ConsignmentStock,
+    DashboardWidgetConfig,
+    DropShipOrder,
+    SavedFilterView,
+)
 from stockmaster.models.finance_activity import FinancialJournalEntry, FinancialReconciliationRun
 from stockmaster.models.fulfillment import Backorder, BinInventory, StockReservation
 from stockmaster.models.inventory import (
@@ -21,6 +35,7 @@ from stockmaster.models.inventory import (
     StockTransferItem,
 )
 from stockmaster.models.invoice import Invoice, InvoiceLine
+from stockmaster.models.kitting import DockAppointment, KitComponent, KitDefinition
 from stockmaster.models.partner import Customer, Supplier
 from stockmaster.models.procurement_ext import (
     PurchaseApprovalPolicy,
@@ -66,6 +81,16 @@ __all__ = [
     "Category",
     "DiscountRule",
     "TaxRate",
+    "BarcodeScanEvent",
+    "BarcodeScanSession",
+    "PriceList",
+    "PriceListItem",
+    "ProductVariant",
+    "VendorContract",
+    "ConsignmentStock",
+    "DashboardWidgetConfig",
+    "DropShipOrder",
+    "SavedFilterView",
     "FinancialJournalEntry",
     "FinancialReconciliationRun",
     "Backorder",
@@ -79,6 +104,9 @@ __all__ = [
     "StockTransferItem",
     "Invoice",
     "InvoiceLine",
+    "DockAppointment",
+    "KitComponent",
+    "KitDefinition",
     "Customer",
     "Supplier",
     "Product",
