@@ -39,13 +39,13 @@ def count_python_meaningful_lines(content: str) -> tuple[int, int, int, int]:
     try:
         tree = ast.parse(content)
         for node in ast.walk(tree):
-            if isinstance(node, (ast.Module, ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef)):
-                if (
-                    node.body
-                    and isinstance(node.body[0], ast.Expr)
-                    and isinstance(node.body[0].value, ast.Constant)
-                    and isinstance(node.body[0].value.value, str)
-                ):
+            if (
+                isinstance(node, (ast.Module, ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef))
+                and node.body
+                and isinstance(node.body[0], ast.Expr)
+                and isinstance(node.body[0].value, ast.Constant)
+                and isinstance(node.body[0].value.value, str)
+            ):
                     doc_node = node.body[0]
                     if hasattr(doc_node, "lineno") and hasattr(doc_node, "end_lineno"):
                         for ln in range(doc_node.lineno, (doc_node.end_lineno or doc_node.lineno) + 1):
