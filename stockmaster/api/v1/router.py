@@ -22,6 +22,7 @@ from stockmaster.api.v1 import (
     procurement_ext,
     products,
     purchases,
+    quality_control,
     reports,
     rma_pricing,
     sales,
@@ -62,3 +63,4 @@ api_router.include_router(enterprise_ext.router)
 api_router.include_router(intelligence_p4.router)
 api_router.include_router(warehouse_p4.router)
 api_router.include_router(operations_p4.router)
+api_router.include_router(quality_control.router)
