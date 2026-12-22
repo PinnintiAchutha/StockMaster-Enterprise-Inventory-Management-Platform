@@ -39,6 +39,8 @@ coverage.xml
 
 # Databases & Local Storage
 *.db
+*.db-shm
+*.db-wal
 *.sqlite
 *.sqlite3
 data/backups/*.zip

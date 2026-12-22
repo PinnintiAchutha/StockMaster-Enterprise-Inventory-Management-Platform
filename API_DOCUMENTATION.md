@@ -21,3 +21,10 @@ Interactive OpenAPI/Swagger documentation is available locally at `http://127.0.
 | `/api/v1/intelligence` | ABC/XYZ matrix, EOQ/ROP, aging, health scan, AR aging, Code128 SVG & PDF labels |
 | `/api/v1/reports` | 15 enterprise reports with PDF/XLSX/CSV/JSON export & history |
 | `/api/v1/admin` | Notifications, audit logs, login history, system settings, ZIP backup & restore |
+| `/api/v1/tenants`, `/branches/{id}/pnl`, `/budgets` | Multi-tenant organizations, quota checks, branch P&L, and fiscal budgets |
+| `/api/v1/fulfillment` | Stock reservations (TTL), backorder queue, and bin putaway/pick-plan/move |
+| `/api/v1/valuation` | Cost layers (FIFO/LIFO/landed), snapshots, GMROI, shelf-life, quarantine, serial lifecycle |
+| `/api/v1/procurement` | Tiered PO approval workflows, supplier lead-time stats, and MRP purchase planner |
+| `/api/v1/commerce` | Pick-Pack-Ship fulfillment waves, RMA inspection/refunds, tiered discounts, and price quotes |
+| `/api/v1/finance` | GL-lite double-entry journals, trial balance, financial reconciliation, employee activity monitoring |
+| `/api/v1/warehouse-ops` | In-transit partial/damaged transfer receipts, auto-rebalance, and blind cycle counts |
